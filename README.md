@@ -36,7 +36,7 @@ python filter_ledger.py file1.xlsx --columns "Accounting Date" Debit Credit "Jou
 ```
 
 Key options:
-- `--cutoff YYYY-MM-DD` — date to filter from (default `2026-04-01`)
+- `--cutoff YYYY-MM-DD` — date to filter from (default `2026-10-29`)
 - `--inclusive` — include transactions on the cutoff date
 - `--columns ...` — columns to keep (default: Accounting Date, Debit, Credit,
   Journal Source, Spend/Revenue Category)

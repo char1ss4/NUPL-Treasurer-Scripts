@@ -100,7 +100,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("files", nargs="*",
                    help="Transactions .xlsx files in data/ (default: every .xlsx in data/)")
-    p.add_argument("--cutoff", default="2026-04-01", help="YYYY-MM-DD (default 2026-04-01)")
+    p.add_argument("--cutoff", default="2026-10-29", help="YYYY-MM-DD (default 2026-10-29)")
     p.add_argument("--inclusive", action="store_true",
                    help="Include transactions ON the cutoff date too")
     p.add_argument("--columns", nargs="+", default=DEFAULT_COLUMNS,
